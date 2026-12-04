@@ -1,8 +1,8 @@
-# Nico Joschke – Automatisierung, Schnittstellen & Softwaretests
+# Nico Joschke – Workflow-Automatisierung & API-Integration
 
 [![Operations Hub CI](https://github.com/Nico89x/nico-joschke-automation-portfolio/actions/workflows/operations-hub-ci.yml/badge.svg)](https://github.com/Nico89x/nico-joschke-automation-portfolio/actions/workflows/operations-hub-ci.yml)
 
-**Junior / Associate · Workflow-Automatisierung · Softwaretesting / QA · Technische Implementierung & Anwendungssupport**
+**Junior Workflow-Automatisierung & API-Integration**
 
 Nach meiner Arbeit im Malerhandwerk steige ich in die IT ein. In eigenen Projekten setze ich Geschäftsabläufe in n8n um, binde APIs an und prüfe, wie Software bei ungültigen Eingaben, externen Fehlern und Wiederholungen reagiert.
 
